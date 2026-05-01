@@ -1,0 +1,52 @@
+{
+    "app": {
+        "name": "Eerlijk Verdeeld"
+    },
+
+    "home": {
+        "title": "Verdeel kosten met een groep, ongeacht wie afrekend",
+        "description": "Een duidelijk overzicht van wie wat heeft betaald en wat nog verrekend moet worden. Alle kosten worden eerlijk verdeeld. Zo zie je in één oogopslag wie nog iets moet betalen of ontvangen.",
+
+        "example": {
+            "title": "Duidelijk overzicht",
+            "description": "Zo min mogelijk betaalverzoeken, inzichtelijk hoe de kosten worden verdeeld. Niet overtuigd? Bekijk het live voorbeeld",
+            "button": "Voorbeeld bekijken"
+        },
+
+        "login": {
+            "title": "Inloggen",
+            "description": "Maak een account aan of log in met je bestaande account om gebruik de maken van Eerlijk verdeeld",
+            "button": "Inloggen / Registreren"
+        }
+    },
+
+    "login": {
+        "login": {
+            "title": "Inloggen",
+            "description": "Log in met je Eerlijk Verdeeld account",
+            "action": "Log in",
+
+            "fields": {
+                "email": "E-mail adres",
+                "password": "Wachtwoord"
+            }
+        },
+        "register": {
+            "title": "Registreren",
+            "description": "Nog geen account? Vul het onderstaande formulier in om je te registreren",
+            "action": "Account aanmaken",
+
+            "fields": {
+                "email": "E-mail adres",
+                "username": "Gebruikersnaam",
+                "password": "Wachtwoord"
+            },
+
+            "field-descriptions": {
+                "email": "Dit e-mail adres word alleen gebruikt voor acties gerelateerd tot jouw account, zoals wachtwoord-vergeten, en zal nooit gebruikt worden voor marketing doeleinden.",
+                "username": "Je gebruikersnaam is zichtbaar voor andere gebruikers met wie je lijstjes deelt. Deze hoeft niet uniek te zijn.",
+                "password": "Je wachtwoord moet je iedere keer invoeren als je wil inloggen. Gebruik minimaal 8 karakters."
+            }
+        }
+    }
+}
