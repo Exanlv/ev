@@ -2,8 +2,10 @@
 
 /**
  * @var \League\Plates\Template\Template $this
- * @var \Tempest\Intl\Translator $translator
  */
+
+use function Tempest\Intl\translate;
+
 ?>
 
 <!DOCTYPE html>
@@ -23,7 +25,7 @@
             <header class="pb-3 mb-4 border-bottom">
                 <a href="/" class="d-flex align-items-center text-body-emphasis text-decoration-none">
                     <span class="fs-4">
-                        <?= $translator->translate('app.name') ?>
+                        <?= translate('app.name') ?>
                     </span>
                 </a>
             </header>
@@ -31,7 +33,7 @@
             <?= $this->section('content') ?>
 
             <footer class="pt-3 mt-4 text-body-secondary border-top">
-                &copy; <?= $translator->translate('app.name') ?>
+                &copy; <?= translate('app.name') ?>
             </footer>
         </div>
     </main>

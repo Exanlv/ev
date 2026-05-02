@@ -6,7 +6,6 @@ use League\Plates\Engine;
 use Tempest\Container\Container;
 use Tempest\Container\DynamicInitializer;
 use Tempest\Container\Singleton;
-use Tempest\Intl\Translator;
 use Tempest\Reflection\ClassReflector;
 use UnitEnum;
 
@@ -23,8 +22,6 @@ class PlatesInitializer implements DynamicInitializer
         $engine = new Engine(
             __DIR__ . '/../../views',
         );
-
-        $engine->addData(['translator' => $container->get(Translator::class)]);
 
         return $engine;
     }
