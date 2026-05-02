@@ -13,7 +13,7 @@ use Tempest\Router\HttpMiddleware;
 use Tempest\Router\HttpMiddlewareCallable;
 
 #[SkipDiscovery]
-class MustBeAuthenticated implements HttpMiddleware
+final class MustBeAuthenticated implements HttpMiddleware
 {
     public function __construct(
         private readonly Authenticator $authenticator,

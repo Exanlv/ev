@@ -9,7 +9,7 @@ use Tempest\Router\Get;
 use Tempest\Router\WithMiddleware;
 
 #[WithMiddleware(MustBeAuthenticated::class)]
-class DashboardController
+final class DashboardController
 {
     #[Get('/dashboard')]
     public function index()

@@ -7,7 +7,7 @@ use Tempest\Auth\Authentication\Authenticator;
 use Tempest\Http\Responses\Redirect;
 use Tempest\Router\Get;
 
-class HomeController
+final class HomeController
 {
     public function __construct(
         private readonly Authenticator $authenticator,

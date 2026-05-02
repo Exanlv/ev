@@ -16,7 +16,7 @@ use Tempest\Router\PreventCrossSiteRequestsMiddleware;
 
 use function Tempest\Container\get;
 
-class LoginController
+final class LoginController
 {
     public function __construct(
         private readonly Authenticator $authenticator,

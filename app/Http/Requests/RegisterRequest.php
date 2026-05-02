@@ -10,7 +10,7 @@ use Tempest\Http\SensitiveField;
 use Tempest\Validation\Rules\HasLength;
 use Tempest\Validation\Rules\IsEmail;
 
-class RegisterRequest implements Request
+final class RegisterRequest implements Request
 {
     use IsRequest;
 
