@@ -17,6 +17,13 @@
             "title": "Inloggen",
             "description": "Maak een account aan of log in met je bestaande account om gebruik de maken van Eerlijk verdeeld",
             "button": "Inloggen / Registreren"
+        },
+
+        "logged-in": {
+            "title": "Welkom",
+            "description": "Je bent ingelogd met je account {$email}",
+            "button": "Naar dashboard",
+            "logout": "Uitloggen"
         }
     },
 
